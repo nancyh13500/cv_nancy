@@ -25,7 +25,8 @@ require_once __DIR__ . '/../templates/header.php';
                 </div>
             </div>
             <div class="col-md-6">
-                <img src="../assets/img/logo-checkit.png" alt="Logo Studi CheckIt" class="img-fluid d-block mx-auto logo-nh">
+                <a href="https://studi-checkit.sites-webnex.fr/" target="_blank" rel="noopener noreferrer">
+                    <img src="../assets/img/logo-checkit.png" alt="Logo Studi CheckIt" class="img-fluid d-block mx-auto logo-nh">
             </div>
         </div>
     </div>
