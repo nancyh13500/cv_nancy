@@ -76,7 +76,7 @@ require_once __DIR__ . '/templates/header.php';
           <div class="card h-100 text-center">
             <img src="assets/img/hook-et-aiguille.png" class="card-img-top project-card-logo mx-auto mt-3" alt="Hook et Aiguille">
             <div class="card-body">
-              <p class="card-text">Patrons de crochet sur mesure</p>
+              <p class="card-text">Patrons de crochet/tricot sur mesure</p>
             </div>
           </div>
         </a>
