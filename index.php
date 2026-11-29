@@ -41,7 +41,7 @@ require_once __DIR__ . '/templates/header.php';
   <div class="projects container">
     <h2 class="text-center mb-5">Mes projets</h2>
     <div class="row g-4 justify-content-center ms-1 me-1">
-      <div class="col-md-6 col-lg-5">
+      <div class="col-sm-6 col-lg-3">
         <a href="pages/webagency.php" class="text-decoration-none">
           <div class="card h-100 text-center">
             <img src="assets/img/logo.png" class="card-img-top project-card-logo mx-auto mt-3" alt="WebAgency">
@@ -51,7 +51,7 @@ require_once __DIR__ . '/templates/header.php';
           </div>
         </a>
       </div>
-      <div class="col-md-6 col-lg-5">
+      <div class="col-sm-6 col-lg-3">
         <a href="pages/studi-checkit.php" class="text-decoration-none">
           <div class="card h-100 text-center">
             <img src="assets/img/logo-checkit.png" class="card-img-top project-card-logo mx-auto mt-3" alt="Checkit">
@@ -61,7 +61,7 @@ require_once __DIR__ . '/templates/header.php';
           </div>
         </a>
       </div>
-      <div class="col-md-6 col-lg-5">
+      <div class="col-sm-6 col-lg-3">
         <a href="pages/ecoride.php" class="text-decoration-none">
           <div class="card h-100 text-center">
             <img src="assets/img/ecoride.png" class="card-img-top project-card-logo mx-auto mt-3" alt="Ecoride">
@@ -71,7 +71,7 @@ require_once __DIR__ . '/templates/header.php';
           </div>
         </a>
       </div>
-      <div class="col-md-6 col-lg-5">
+      <div class="col-sm-6 col-lg-3">
         <a href="pages/hook-et-aiguille.php" class="text-decoration-none">
           <div class="card h-100 text-center">
             <img src="assets/img/hook-et-aiguille.png" class="card-img-top project-card-logo mx-auto mt-3" alt="Hook et Aiguille">
