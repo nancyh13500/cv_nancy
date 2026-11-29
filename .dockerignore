@@ -1,0 +1,7 @@
+.git
+.github
+.vscode
+.qodo
+dist
+netlify.toml
+build.php

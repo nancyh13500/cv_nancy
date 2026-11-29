@@ -1,0 +1,17 @@
+# Déploiement Netlify : le site PHP est rendu en HTML statique au build.
+# (Le Dockerfile / docker-compose.yml restent utilisables pour le mode PHP/Apache.)
+
+[build]
+  command = "php build.php"
+  publish = "dist"
+
+# Anciennes URLs .php -> pages statiques .html
+[[redirects]]
+  from = "/index.php"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/:page.php"
+  to = "/pages/:page.html"
+  status = 301

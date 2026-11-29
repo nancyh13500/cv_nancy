@@ -71,6 +71,16 @@ require_once __DIR__ . '/templates/header.php';
           </div>
         </a>
       </div>
+      <div class="col-md-4">
+        <a href="pages/hook-et-aiguille.php" class="text-decoration-none">
+          <div class="card h-100 text-center">
+            <img src="assets/img/hook-et-aiguille.png" class="card-img-top project-card-logo mx-auto mt-3" alt="Hook et Aiguille">
+            <div class="card-body">
+              <p class="card-text">Patrons de crochet sur mesure</p>
+            </div>
+          </div>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -97,22 +107,25 @@ require_once __DIR__ . '/templates/header.php';
       recontacterai.</p>
     <div class="row justify-content-center mt-4">
       <div class="col-md-4">
-        <form>
+        <!-- Formulaire géré par Netlify Forms (data-netlify) une fois déployé sur Netlify -->
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="d-none"><label>Ne pas remplir : <input name="bot-field"></label></p>
           <div class="mb-3">
             <label for="name" class="form-label">Nom</label>
-            <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+            <input type="text" class="form-control" id="name" name="name" placeholder="Votre nom" required>
           </div>
           <div class="mb-3">
             <label for="email" class="form-label">Email</label>
-            <input type="email" class="form-control" id="email" placeholder="Votre email" required>
+            <input type="email" class="form-control" id="email" name="email" placeholder="Votre email" required>
           </div>
           <div class="mb-3">
             <label for="phone" class="form-label">Téléphone</label>
-            <input type="tel" class="form-control" id="phone" placeholder="Votre téléphone">
+            <input type="tel" class="form-control" id="phone" name="phone" placeholder="Votre téléphone">
           </div>
           <div class="mb-3">
             <label for="message" class="form-label">Message</label>
-            <textarea class="form-control" id="message" rows="4" placeholder="Votre message" required></textarea>
+            <textarea class="form-control" id="message" name="message" rows="4" placeholder="Votre message" required></textarea>
           </div>
           <div class="d-grid">
             <button type="submit" class="btn btn-light mt-3">Envoyer le message</button>
