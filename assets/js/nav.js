@@ -43,20 +43,37 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  // Scroll fluide vers les ancres
-  navLinks.forEach(function(link) {
+  // Scroll fluide vers les ancres de la page courante (sans ajouter #... dans l'URL)
+  document.querySelectorAll('a[href*="#"]').forEach(function(link) {
     link.addEventListener('click', function(e) {
-      const targetId = this.getAttribute('href');
-      if (targetId.startsWith('#')) {
+      const url = new URL(this.href, window.location.href);
+      if (url.pathname !== window.location.pathname || !url.hash) return;
+      const target = document.querySelector(url.hash);
+      if (target) {
         e.preventDefault();
-        const target = document.querySelector(targetId);
-        if (target) {
-          window.scrollTo({
-            top: target.offsetTop - 80,
-            behavior: 'smooth'
-          });
-        }
+        window.scrollTo({
+          top: target.offsetTop - 80,
+          behavior: 'smooth'
+        });
       }
     });
   });
+});
+
+// À l'ouverture / au rechargement, la page démarre en haut (accueil).
+// Seul un lien venant d'une autre page (ex. « Retour aux projets ») amène sur une section,
+// puis l'ancre est retirée de l'URL pour qu'un rechargement revienne en haut.
+if ('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+}
+window.addEventListener('load', function () {
+  const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  const isReload = nav && nav.type === 'reload';
+  const hash = window.location.hash;
+  const target = hash && !isReload ? document.querySelector(hash) : null;
+
+  if (hash) {
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+  }
+  window.scrollTo(0, target ? target.offsetTop - 80 : 0);
 });
