@@ -10,7 +10,7 @@ require_once __DIR__ . '/templates/header.php';
     <h3 class="lead">Développeur web et web mobile full stack</h3>
     <a href="#projects" class="btn btn-projects btn-light mt-4">Découvrir mes projets</a>
     <div class="cv mt-4">
-      <a href="cv/cv nancy.pdf" class="btn btn-cv btn-light" target="_blank">Télécharger mon CV</a>
+      <a href="cv/cn nancy_2.pdf" class="btn btn-cv btn-light" target="_blank">Télécharger mon CV</a>
     </div>
 
   </div>

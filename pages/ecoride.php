@@ -16,7 +16,7 @@ require_once __DIR__ . '/../templates/header.php';
         <div class="row flex-lg-row align-items-center g-5 py-5">
             <div class="col-md-6">
                 <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">À propos du projet</h1>
-                <p class="pt-3">Cette application permet aux utilisateurs de consulter un covoiturage écologique et responsable.</p>
+                <p class="pt-3">Cette application a été faite dans le cadre de mon titre professionel. Le sujet et le cahier des charges étpermet aux utilisateurs de consulter un covoiturage écologique et responsable.</p>
                 <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-5">
                     <a href="../index.php#projects" class="btn bg-dark text-white btn-lg px-4 me-md-2">
                         <i class="bi bi-arrow-left"></i> Retour aux projets
