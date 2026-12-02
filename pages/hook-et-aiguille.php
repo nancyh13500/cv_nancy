@@ -41,26 +41,26 @@ require_once __DIR__ . '/../templates/header.php';
         <h2 class="text-center mb-5">Technologies utilisées</h2>
         <div class="row g-4 justify-content-center">
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-filetype-js" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/javascript.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">JavaScript</p>
                 </div>
             </div>
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-layers" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/vuejs.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">Vue.js</p>
                 </div>
             </div>
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-lightning-charge" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/vite.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">Vite</p>
                 </div>
             </div>
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-cloud-upload" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/netlify.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">Netlify</p>
                 </div>
             </div>

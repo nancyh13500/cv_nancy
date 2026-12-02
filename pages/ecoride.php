@@ -141,28 +141,40 @@ function ecorideShot(string $file, string $alt, string $extraClass = ''): void
     <div class="container">
         <h2 class="text-center mb-5">Technologies utilisées</h2>
         <div class="row g-4 justify-content-center">
-            <div class="col-md-3 col-sm-6 text-center">
+            <div class="col-lg-2 col-md-4 col-sm-6 text-center">
                 <div class="tech-card">
                     <img src="../assets/img/tech/html5.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">HTML5</p>
                 </div>
             </div>
-            <div class="col-md-3 col-sm-6 text-center">
+            <div class="col-lg-2 col-md-4 col-sm-6 text-center">
                 <div class="tech-card">
                     <img src="../assets/img/tech/css3.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">CSS3</p>
                 </div>
             </div>
-            <div class="col-md-3 col-sm-6 text-center">
+            <div class="col-lg-2 col-md-4 col-sm-6 text-center">
                 <div class="tech-card">
                     <img src="../assets/img/tech/javascript.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">JavaScript</p>
                 </div>
             </div>
-            <div class="col-md-3 col-sm-6 text-center">
+            <div class="col-lg-2 col-md-4 col-sm-6 text-center">
                 <div class="tech-card">
                     <img src="../assets/img/tech/mysql.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">MySQL</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-sm-6 text-center">
+                <div class="tech-card">
+                    <img src="../assets/img/tech/mongodb.svg" alt="" width="64" height="64">
+                    <p class="mt-3 mb-0">MongoDB</p>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-4 col-sm-6 text-center">
+                <div class="tech-card">
+                    <img src="../assets/img/tech/docker.svg" alt="" width="64" height="64">
+                    <p class="mt-3 mb-0">Docker</p>
                 </div>
             </div>
         </div>
