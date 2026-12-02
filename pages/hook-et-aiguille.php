@@ -6,7 +6,7 @@ require_once __DIR__ . '/../templates/header.php';
 <header class="hero-section" style="min-height: 400px;">
     <div class="container">
         <h1 class="name display-4 fw-bold">Hook et Aiguille</h1>
-        <h3 class="lead">Patrons de crochet sur mesure</h3>
+        <h3 class="lead">Patrons de tricot et crochet sur mesure</h3>
     </div>
 </header>
 
