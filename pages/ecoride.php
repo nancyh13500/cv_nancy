@@ -120,7 +120,7 @@ function ecorideShot(string $file, string $alt, string $extraClass = ''): void
 
 <!-- Modale d'agrandissement des captures -->
 <div class="modal fade" id="shotModal" tabindex="-1" aria-label="Capture agrandie" aria-hidden="true">
-    <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-dialog modal-xl modal-dialog-centered shot-modal-dialog">
         <div class="modal-content bg-transparent border-0">
             <button type="button" class="btn-close btn-close-white ms-auto mb-2" data-bs-dismiss="modal" aria-label="Fermer"></button>
             <img src="" alt="" class="img-fluid rounded shot-modal-img">

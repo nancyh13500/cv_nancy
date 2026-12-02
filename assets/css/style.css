@@ -548,8 +548,15 @@ footer {
   opacity: 1;
 }
 
+/* Fenêtre de zoom : presque tout l'écran (n'affecte pas les aperçus) */
+.shot-modal-dialog {
+  max-width: 95vw;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
 .shot-modal-img {
-  max-height: 85vh;
+  max-height: 92vh;
   width: auto;
   margin: 0 auto;
   background: #fff;
