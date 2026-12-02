@@ -104,9 +104,9 @@ function ecorideShot(string $file, string $alt, string $extraClass = ''): void
         <div class="row align-items-center g-5 flex-lg-row-reverse">
             <div class="col-lg-6">
                 <span class="project-step">Étape 4</span>
-                <h3 class="fw-bold mt-2">Administrateur &amp; Espaces employé
-                    <p>Les employés modèrent les avis avant publication. L'administrateur suit l'activité de la
-                        plateforme et son impact écologique : kilomètres partagés, CO₂ évité, trajets électriques.</p>
+                <h3 class="fw-bold mt-2">Administrateur &amp; Espace employé</h3>
+                <p>Les employés modèrent les avis avant publication. L'administrateur suit l'activité de la
+                    plateforme et son impact écologique : kilomètres partagés, CO₂ évité, trajets électriques.</p>
             </div>
             <div class="col-lg-6">
                 <?php ecorideShot('ecoride dashboard.png', "Tableau de bord administrateur et impact écologique", 'mb-3'); ?>
