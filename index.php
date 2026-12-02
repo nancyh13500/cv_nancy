@@ -132,6 +132,7 @@ require_once __DIR__ . '/templates/header.php';
           <div class="d-grid">
             <button type="submit" class="btn btn-light mt-3">Envoyer le message</button>
           </div>
+          <div id="form-status" class="mt-3 text-center" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>
