@@ -471,3 +471,13 @@ footer {
     min-height: 915px;
   }
 }
+/* Messages du formulaire de contact (fond sombre) */
+.form-status-success {
+  color: #6ea8fe;
+  font-weight: 600;
+}
+
+.form-status-error {
+  color: #ff8a80;
+  font-weight: 600;
+}

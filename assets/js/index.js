@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const showStatus = (text, ok) => {
     status.textContent = text;
-    status.className = 'mt-3 text-center ' + (ok ? 'text-success' : 'text-danger');
+    status.className = 'mt-3 text-center ' + (ok ? 'form-status-success' : 'form-status-error');
   };
 
   form.addEventListener('submit', async (event) => {
