@@ -46,7 +46,7 @@ require_once __DIR__ . '/templates/header.php';
           <div class="card h-100 text-center">
             <img src="assets/img/logo.png" class="card-img-top project-card-logo mx-auto mt-3" alt="WebAgency">
             <div class="card-body">
-              <p class="card-text">L'agence de tous vos projets et en tout liberté.</p>
+              <p class="card-text">L'agence de tous vos projets en toute liberté.</p>
             </div>
           </div>
         </a>
