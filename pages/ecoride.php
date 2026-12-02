@@ -59,13 +59,13 @@ function ecorideShot(string $file, string $alt, string $extraClass = ''): void
 
         <!-- Étape 1 : maquettes -->
         <div class="row align-items-center g-5 mb-5">
-            <div class="col-lg-5">
+            <div class="col-lg-6">
                 <span class="project-step">Étape 1</span>
                 <h3 class="fw-bold mt-2">Maquettes desktop &amp; mobile</h3>
                 <p>Conception de l'interface avant le développement : page d'accueil avec recherche de trajet,
                     trajets du moment, avis des utilisateurs, et une version mobile pensée dès le départ.</p>
             </div>
-            <div class="col-lg-7">
+            <div class="col-lg-6">
                 <div class="row g-3 align-items-center">
                     <div class="col-8"><?php ecorideShot('ecoride accueil.jpg', "Maquette de la page d'accueil Ecoride"); ?></div>
                     <div class="col-4"><?php ecorideShot('ecoride page connexion mobile.jpg', 'Maquette mobile de la page de connexion'); ?></div>
@@ -75,29 +75,40 @@ function ecorideShot(string $file, string $alt, string $extraClass = ''): void
 
         <!-- Étape 2 : recherche de trajets -->
         <div class="row align-items-center g-5 mb-5 flex-lg-row-reverse">
-            <div class="col-lg-5">
+            <div class="col-lg-6">
                 <span class="project-step">Étape 2</span>
                 <h3 class="fw-bold mt-2">Recherche et filtres de trajets</h3>
                 <p>L'application développée : recherche par ville et date, filtre « voyage écologique »
                     (véhicules électriques), crédit maximum, note du chauffeur et suggestions de trajets.</p>
             </div>
-            <div class="col-lg-7">
-                <div class="row g-3 align-items-center">
-                    <div class="col-6"><?php ecorideShot('ecoride filtre.png', 'Page de recherche de trajets avec filtres'); ?></div>
-                    <div class="col-6"><?php ecorideShot('ecoride temps ecoulé.png', 'Suivi d\'un trajet en cours : durée, distance et CO2'); ?></div>
-                </div>
+            <div class="col-lg-6">
+                <?php ecorideShot('ecoride filtre.png', 'Page de recherche de trajets avec filtres'); ?>
             </div>
         </div>
 
-        <!-- Étape 3 : espaces employé et administrateur -->
-        <div class="row align-items-center g-5">
-            <div class="col-lg-5">
+        <!-- Étape 3 : suivi du trajet et calcul du temps -->
+        <div class="row align-items-center g-5 mb-5">
+            <div class="col-lg-6">
                 <span class="project-step">Étape 3</span>
+                <h3 class="fw-bold mt-2">Suivi des trajets en temps réel</h3>
+                <p>Le chauffeur démarre puis arrête son covoiturage depuis son espace. Pendant le trajet, l'application
+                    calcule le temps écoulé et le compare à la durée estimée. Elle affiche aussi la distance parcourue
+                    et le CO₂ émis par passager.</p>
+            </div>
+            <div class="col-lg-6">
+                <?php ecorideShot('ecoride temps ecoulé.png', 'Suivi d\'un trajet en cours : temps écoulé, durée estimée, distance et CO2'); ?>
+            </div>
+        </div>
+
+        <!-- Étape 4 : espaces employé et administrateur -->
+        <div class="row align-items-center g-5 flex-lg-row-reverse">
+            <div class="col-lg-6">
+                <span class="project-step">Étape 4</span>
                 <h3 class="fw-bold mt-2">Espaces employé &amp; administrateur</h3>
                 <p>Les employés modèrent les avis avant publication. L'administrateur suit l'activité de la
                     plateforme et son impact écologique : kilomètres partagés, CO₂ évité, trajets électriques.</p>
             </div>
-            <div class="col-lg-7">
+            <div class="col-lg-6">
                 <?php ecorideShot('ecoride dashboard.png', "Tableau de bord administrateur et impact écologique", 'mb-3'); ?>
                 <div class="row g-3">
                     <div class="col-6 offset-3"><?php ecorideShot('avis en attente.png', 'Espace employé : avis en attente de validation'); ?></div>

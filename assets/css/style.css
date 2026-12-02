@@ -497,7 +497,9 @@ footer {
 .project-shot {
   position: relative;
   display: block;
-  width: 100%;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
   padding: 0;
   border: 0;
   background: none;
@@ -505,10 +507,19 @@ footer {
   transition: transform 0.25s ease;
 }
 
+/* Aperçus compacts : l'image complète s'ouvre au clic */
 .project-shot img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 320px;
   height: auto;
+}
+
+@media (max-width: 767px) {
+  .project-shot img {
+    max-height: 260px;
+  }
 }
 
 .project-shot:hover,
