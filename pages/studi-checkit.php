@@ -22,11 +22,15 @@ require_once __DIR__ . '/../templates/header.php';
                     <a href="../index.php#projects" class="btn bg-dark text-white btn-lg px-4 me-md-2">
                         <i class="bi bi-arrow-left"></i> Retour aux projets
                     </a>
+                    <a href="https://nancyh13.alwaysdata.net/index.php" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-lg px-4">
+                        Voir le site <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
                 </div>
             </div>
             <div class="col-md-6">
-                <a href="https://studi-checkit.sites-webnex.fr/" target="_blank" rel="noopener noreferrer">
+                <a href="https://nancyh13.alwaysdata.net/index.php" target="_blank" rel="noopener noreferrer">
                     <img src="../assets/img/logo-checkit.png" alt="Logo Studi CheckIt" class="img-fluid d-block mx-auto logo-nh">
+                </a>
             </div>
         </div>
     </div>

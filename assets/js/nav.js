@@ -69,8 +69,14 @@ if ('scrollRestoration' in history) {
 window.addEventListener('load', function () {
   const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
   const isReload = nav && nav.type === 'reload';
+  // On ne va sur une section que si l'on vient d'une page du site (ex. « Retour aux projets »).
+  // Favori, lien externe, historique ou URL tapée avec #... => accueil.
+  let fromSite = false;
+  try {
+    fromSite = !!document.referrer && new URL(document.referrer).origin === window.location.origin;
+  } catch (e) {}
   const hash = window.location.hash;
-  const target = hash && !isReload ? document.querySelector(hash) : null;
+  const target = hash && fromSite && !isReload ? document.querySelector(hash) : null;
 
   if (hash) {
     history.replaceState(null, '', window.location.pathname + window.location.search);
