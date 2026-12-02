@@ -26,10 +26,104 @@ require_once __DIR__ . '/../templates/header.php';
             <div class="col-md-6">
                 <a href="https://ecoride.lokia.fr/" target="_blank" rel="noopener noreferrer">
                     <img src="../assets/img/ecoride fond blanc.png" alt="Ecoride" class="img-fluid d-block mx-auto logo-nh">
+                </a>
             </div>
         </div>
     </div>
 </section>
+
+<?php
+// Captures du projet : les noms de fichiers contiennent des espaces / accents,
+// on les encode pour obtenir des URL valides (PHP local comme build Netlify).
+function ecorideImg(string $file): string
+{
+    return '../assets/img/ecoride_img/' . rawurlencode($file);
+}
+
+function ecorideShot(string $file, string $alt, string $extraClass = ''): void
+{
+    $src = htmlspecialchars(ecorideImg($file));
+    $alt = htmlspecialchars($alt);
+    echo '<button type="button" class="project-shot ' . $extraClass . '" data-bs-toggle="modal" data-bs-target="#shotModal" data-src="' . $src . '" data-alt="' . $alt . '">'
+        . '<img src="' . $src . '" alt="' . $alt . '" class="img-fluid" loading="lazy">'
+        . '<span class="project-shot-zoom"><i class="bi bi-arrows-fullscreen"></i></span>'
+        . '</button>';
+}
+?>
+
+<!-- Section : de la maquette à l'application -->
+<section class="project-gallery py-5 bg-light">
+    <div class="container px-4">
+        <h2 class="text-center mb-2">De la maquette à l'application</h2>
+        <p class="text-center text-muted mb-5">Cliquez sur une image pour l'agrandir.</p>
+
+        <!-- Étape 1 : maquettes -->
+        <div class="row align-items-center g-5 mb-5">
+            <div class="col-lg-5">
+                <span class="project-step">Étape 1</span>
+                <h3 class="fw-bold mt-2">Maquettes desktop &amp; mobile</h3>
+                <p>Conception de l'interface avant le développement : page d'accueil avec recherche de trajet,
+                    trajets du moment, avis des utilisateurs, et une version mobile pensée dès le départ.</p>
+            </div>
+            <div class="col-lg-7">
+                <div class="row g-3 align-items-center">
+                    <div class="col-8"><?php ecorideShot('ecoride accueil.jpg', "Maquette de la page d'accueil Ecoride"); ?></div>
+                    <div class="col-4"><?php ecorideShot('ecoride page connexion mobile.jpg', 'Maquette mobile de la page de connexion'); ?></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Étape 2 : recherche de trajets -->
+        <div class="row align-items-center g-5 mb-5 flex-lg-row-reverse">
+            <div class="col-lg-5">
+                <span class="project-step">Étape 2</span>
+                <h3 class="fw-bold mt-2">Recherche et filtres de trajets</h3>
+                <p>L'application développée : recherche par ville et date, filtre « voyage écologique »
+                    (véhicules électriques), crédit maximum, note du chauffeur et suggestions de trajets.</p>
+            </div>
+            <div class="col-lg-7">
+                <div class="row g-3 align-items-center">
+                    <div class="col-6"><?php ecorideShot('ecoride filtre.png', 'Page de recherche de trajets avec filtres'); ?></div>
+                    <div class="col-6"><?php ecorideShot('ecoride temps ecoulé.png', 'Suivi d\'un trajet en cours : durée, distance et CO2'); ?></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Étape 3 : espaces employé et administrateur -->
+        <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+                <span class="project-step">Étape 3</span>
+                <h3 class="fw-bold mt-2">Espaces employé &amp; administrateur</h3>
+                <p>Les employés modèrent les avis avant publication. L'administrateur suit l'activité de la
+                    plateforme et son impact écologique : kilomètres partagés, CO₂ évité, trajets électriques.</p>
+            </div>
+            <div class="col-lg-7">
+                <?php ecorideShot('ecoride dashboard.png', "Tableau de bord administrateur et impact écologique", 'mb-3'); ?>
+                <div class="row g-3">
+                    <div class="col-6 offset-3"><?php ecorideShot('avis en attente.png', 'Espace employé : avis en attente de validation'); ?></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modale d'agrandissement des captures -->
+<div class="modal fade" id="shotModal" tabindex="-1" aria-label="Capture agrandie" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content bg-transparent border-0">
+            <button type="button" class="btn-close btn-close-white ms-auto mb-2" data-bs-dismiss="modal" aria-label="Fermer"></button>
+            <img src="" alt="" class="img-fluid rounded shot-modal-img">
+        </div>
+    </div>
+</div>
+<script>
+    document.getElementById('shotModal').addEventListener('show.bs.modal', function(event) {
+        const trigger = event.relatedTarget;
+        const img = this.querySelector('.shot-modal-img');
+        img.src = trigger.dataset.src;
+        img.alt = trigger.dataset.alt;
+    });
+</script>
 
 <!-- Section technologies utilisées -->
 <section class="py-5 bg-dark text-white">
@@ -58,42 +152,6 @@ require_once __DIR__ . '/../templates/header.php';
                 <div class="p-4 bg-secondary rounded">
                     <i class="bi bi-database" style="font-size: 3rem;"></i>
                     <p class="mt-3 mb-0">Base de données</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Section fonctionnalités -->
-<section class="py-5 bg-white">
-    <div class="container">
-        <h2 class="text-center mb-5">Fonctionnalités</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body text-center">
-                        <i class="bi bi-plus-circle" style="font-size: 2.5rem; color: #333;"></i>
-                        <h5 class="card-title mt-3">Création de tâches</h5>
-                        <p class="card-text">Ajoutez facilement de nouvelles tâches à votre liste avec une description détaillée.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body text-center">
-                        <i class="bi bi-check2-square" style="font-size: 2.5rem; color: #333;"></i>
-                        <h5 class="card-title mt-3">Gestion des tâches</h5>
-                        <p class="card-text">Marquez vos tâches comme terminées, modifiez-les ou supprimez-les selon vos besoins.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body text-center">
-                        <i class="bi bi-folder" style="font-size: 2.5rem; color: #333;"></i>
-                        <h5 class="card-title mt-3">Organisation</h5>
-                        <p class="card-text">Organisez vos tâches par catégories et suivez votre progression au quotidien.</p>
-                    </div>
                 </div>
             </div>
         </div>

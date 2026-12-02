@@ -481,3 +481,65 @@ footer {
   color: #ff8a80;
   font-weight: 600;
 }
+
+/* Page projet : captures (galerie + agrandissement) */
+.project-step {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: #212529;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.project-shot {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  transition: transform 0.25s ease;
+}
+
+.project-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-shot:hover,
+.project-shot:focus-visible {
+  transform: translateY(-4px);
+}
+
+.project-shot-zoom {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(33, 37, 41, 0.8);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.project-shot:hover .project-shot-zoom,
+.project-shot:focus-visible .project-shot-zoom {
+  opacity: 1;
+}
+
+.shot-modal-img {
+  max-height: 85vh;
+  width: auto;
+  margin: 0 auto;
+  background: #fff;
+}
