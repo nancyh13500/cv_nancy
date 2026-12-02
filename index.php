@@ -19,13 +19,13 @@ require_once __DIR__ . '/templates/header.php';
 <!-- Section presentation -->
 <section class="presentation" id="presentation">
   <div class="container px-4 py-5">
-    <div class="row flex-lg-row align-items-start g-5 py-5">
+    <div class="row flex-lg-row align-items-center g-5 py-5">
       <div class="col-md-6">
         <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">A propos de moi</h1>
         <p class="pt-5 fs-5 fw-semibold">🎓 Nouveau diplôme en poche : le titre professionnel <strong>Développeur Web et Web Mobile</strong> !</p>
         <p>Après une reconversion professionnelle, j'ai fait du développement web mon nouveau métier : un domaine passionnant et complet, du design de l'interface jusqu'à la base de données.</p>
         <p>Vous trouverez ci-dessous les projets réalisés pendant ma formation, ceux qui m'ont permis d'apprendre et de progresser concrètement.</p>
-        <p>Vous avez un projet de site ou d'application ? <strong>Je suis disponible pour en discuter avec vous.</strong></p>
+        <p>Vous avez un projet de site ou d'application ? <br><strong>Je suis disponible pour en discuter avec vous.</strong></p>
         <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-5">
           <a href="/cv/cv nancy.pdf" type="button" class="btn bg-dark text-white btn-lg px-4 me-md-2" target="_blank">Télécharger mon CV</a>
         </div>
