@@ -41,63 +41,27 @@ require_once __DIR__ . '/../templates/header.php';
         <h2 class="text-center mb-5">Technologies utilisées</h2>
         <div class="row g-4 justify-content-center">
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-filetype-html" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/html5.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">HTML5</p>
                 </div>
             </div>
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-filetype-css" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/css3.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">CSS3</p>
                 </div>
             </div>
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-filetype-js" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/javascript.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">JavaScript</p>
                 </div>
             </div>
             <div class="col-md-3 col-sm-6 text-center">
-                <div class="p-4 bg-secondary rounded">
-                    <i class="bi bi-cloud-upload" style="font-size: 3rem;"></i>
+                <div class="tech-card">
+                    <img src="../assets/img/tech/netlify.svg" alt="" width="64" height="64">
                     <p class="mt-3 mb-0">Netlify</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Section fonctionnalités -->
-<section class="py-5 bg-white">
-    <div class="container">
-        <h2 class="text-center mb-5">Fonctionnalités</h2>
-        <div class="row g-4">
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body text-center">
-                        <i class="bi bi-images" style="font-size: 2.5rem; color: #333;"></i>
-                        <h5 class="card-title mt-3">Slider et animations</h5>
-                        <p class="card-text">Bannière avec images en rotation, menu qui se masque au défilement et apparition des images au scroll.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body text-center">
-                        <i class="bi bi-funnel" style="font-size: 2.5rem; color: #333;"></i>
-                        <h5 class="card-title mt-3">Portfolio filtrable</h5>
-                        <p class="card-text">Galerie des réalisations de l'agence, filtrable par catégorie (créatif, corporate, portfolio).</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <div class="card-body text-center">
-                        <i class="bi bi-envelope-paper" style="font-size: 2.5rem; color: #333;"></i>
-                        <h5 class="card-title mt-3">Formulaire de contact</h5>
-                        <p class="card-text">Formulaire géré par Netlify Forms pour permettre aux clients de contacter l'agence.</p>
-                    </div>
                 </div>
             </div>
         </div>
